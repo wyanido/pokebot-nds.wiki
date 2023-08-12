@@ -1,6 +1,10 @@
 ## Getting Started
 ### Installing the dashboard
-Once you have a copy of the main project, download the `dashboard-template.tar.gz` template from [here](https://github.com/wyanido/pokebot-nds/releases/tag/dashboard) and combine the extracted dashboard folder with the dashboard folder within the main project. The contents of the template are not included within the main project due to its huge file size. You will only need to download it once.
+Download [dashboard-template.tar.gz](https://github.com/wyanido/pokebot-nds/releases/tag/dashboard) and merge the extracted folder with the 'dashboard' folder within the main project. The template only contains the files necessary to run it as an application. Its contents aren't included within the main project due to its huge file size. You will only need to download it once.
+
+Once merged, you will be left with a single dashboard folder that looks like this inside.
+
+![](https://github.com/wyanido/pokebot-nds/blob/main/wiki/dashboard-contents.png)
 
 ### Enabling BizHawk sockets
 The dashboard relies on net sockets to communicate with BizHawk, which aren't enabled in the emulator by default. Execute BizHawk with the arguments `--socket_ip=127.0.0.1 --socket_port=51055` to enable it. The two easiest ways to do this are:
