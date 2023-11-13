@@ -1,10 +1,6 @@
 ## Getting Started
 ### Installing the dashboard
-Download [dashboard-template.tar.gz](https://github.com/wyanido/pokebot-nds/releases/tag/dashboard) and merge the extracted folder with the 'dashboard' folder within the main project. The template only contains the files necessary to run it as an application. Its contents aren't included within the main project due to its huge file size. You will only need to download it once.
-
-Once merged, you will be left with a single dashboard folder with these contents.
-
-![](https://github.com/wyanido/pokebot-nds/blob/main/wiki/dashboard-contents.png)
+Download [the latest version](https://github.com/wyanido/pokebot-nds/releases/latest) and extract the folder anywhere you like. The .7z file contains a packaged dashboard executable for Windows that has no dependencies, but for other platforms (or if you prefer), you can install [node.js](https://nodejs.org/en/download) and run the bot directly from the source code.
 
 ### Enabling BizHawk sockets
 The dashboard relies on net sockets to communicate with BizHawk, which aren't enabled in the emulator by default. Execute BizHawk with the arguments `--socket_ip=127.0.0.1 --socket_port=51055` to enable it. The two easiest ways to do this are:
@@ -19,4 +15,4 @@ The dashboard relies on net sockets to communicate with BizHawk, which aren't en
 ![](https://github.com/wyanido/pokebot-nds/blob/main/wiki/shortcut.png)
 
 ### Running the tool
-Start the dashboard by executing `pokebot-nds.exe` from the dashboard folder. This must be running when you open BizHawk and enable `pokebot-nds.lua` in BizHawk's Lua Console.
+Start the dashboard by executing `pokebot-nds.exe` from the dashboard folder. **This must be running before you open BizHawk and enable `pokebot-nds.lua` in BizHawk's Lua Console.**
