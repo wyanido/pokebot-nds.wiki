@@ -12,7 +12,7 @@ The dashboard relies on net sockets to communicate with BizHawk, which aren't en
 **Or creating a shortcut**
 * Append the same arguments (`--socket_ip=127.0.0.1 --socket_port=51055`) to the end of the 'Target' field after the file path.
 
-![](https://github.com/wyanido/pokebot-nds/blob/main/wiki/shortcut.png)
+![](https://i.imgur.com/IvTNbWz.png)
 
 ### Running the tool
 Start the dashboard by executing `pokebot-nds.exe` from the dashboard folder. **This must be running before you open BizHawk and enable `pokebot-nds.lua` in BizHawk's Lua Console.**
