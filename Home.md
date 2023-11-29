@@ -1,7 +1,7 @@
-## Errors
+## Common Errors
 #### System.Net.SocketException (0x80004005): No connection could be made because the target machine actively refused it
 
-> Make sure the dashboard is running both while you open BizHawk and enable pokebot-nds.luain the Lua console. You can close the dashboard afterwards, but it must be running for this part of initialisation.
+> Make sure the dashboard is running both while you open BizHawk and enable pokebot-nds.lua in the Lua console. You can close the dashboard afterwards, but it must be running for this part of initialisation.
 
 #### NLua.Exceptions.LuaScriptException: [string "main"]:??: module 'lua\json' not found: no field package.preload['lua\json']
 
